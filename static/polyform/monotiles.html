@@ -1998,7 +1998,7 @@ was compared on.
 <td>6–19</td><td>10 397 313</td><td>623 986</td>
 <td>1</td><td>159 484</td><td>6 665</td>
 <td>6 458</td><td>32</td>
-<td>205</td><td>3</td><td>2</td></tr>
+<td>207</td><td>3</td><td class="zero">0</td></tr>
 
 <tr><td>45°</td><td>right angles only</td><td>1</td>
 <td>4–22</td><td>69 562</td><td>41 332</td>
@@ -2099,14 +2099,10 @@ the hat's family, its two kinds of edge in that ratio; the hat
 (30°, two lengths) in
 2 branches.
 These are the known monotiles, found again with no arithmetic to point at them.
- 3 further pairs are unsettled and
+ 1 further pair is unsettled and
 listed in the data (<code>data/equilateral/free-*.jsonl</code>):
 the 23-gon with turns 0 2 2 0 2 10 2 0 2 10 2 0 10 2 2 2 2 10 0 2 10 10 2 (in units of 30°)
-with every placement, which has 73 ways to sit beside a copy of itself; 
-the 19-gon with turns 2 2 4 10 2 2 10 2 10 2 10 4 2 2 10 2 10 2 8 (in units of 30°)
-with every placement; 
-the 19-gon with turns 2 2 4 10 2 8 2 10 4 10 2 4 10 2 2 8 2 2 10 (in units of 30°)
-with every placement.
+with every placement, which has 73 ways to sit beside a copy of itself.
 
 
 
@@ -2160,6 +2156,12 @@ no periodic tiling with 4 orbits of tiles or fewer;
 the 19-gon with turns 0 0 0 2 0 2 10 2 0 2 2 10 0 2 0 2 0 10 4 (units of 30°),
 3 rings, 24 ways to sit beside a copy, and
 no periodic tiling with 4 orbits of tiles or fewer; 
+the 19-gon with turns 2 2 4 10 2 2 10 2 10 2 10 4 2 2 10 2 10 2 8 (units of 30°),
+3 rings, and
+no periodic tiling with 8 orbits of tiles or fewer; 
+the 19-gon with turns 2 2 4 10 2 8 2 10 4 10 2 4 10 2 2 8 2 2 10 (units of 30°),
+3 rings, and
+no periodic tiling with 7 orbits of tiles or fewer; 
 the 12-gon with turns 1 1 1 3 1 7 1 1 3 9 3 9 (units of 36°),
 3 rings, 121 ways to sit beside a copy, and
 no periodic tiling with 7 orbits of tiles or fewer.
@@ -2328,14 +2330,14 @@ might gain from sides that are slid against each other, and that is not searched
 
 
 <p>
-The same count, every neighbour allowed, was then made for all 432 polygons
+The same count, every neighbour allowed, was then made for all 434 polygons
 of the one-length sweeps that do not tile although their neighbours survive the pruning
 &mdash; the ones that look most like tilers. 104 have
 exactly 1 ring, 263 have
-exactly 2 rings, 53 have
+exactly 2 rings, 54 have
 exactly 3 rings, 3 have
 exactly 4 rings, 1 has
-exactly 6 rings; for 8 the search one ring deeper did not
+exactly 6 rings; for 9 the search one ring deeper did not
 finish. For 251 of them that is more than the neighbours of a tiling allow.
 Those with four or more are below. And for the 60 with three rings or more
 the count was made again with copies allowed half a step out of line: none gains a
@@ -2534,6 +2536,25 @@ eight tiles to a period, and the search for one with up to
 ten orbits ran to its end and found none.
 Up to its own size the hat is the only polygon that arithmetic forces to be uneven and
 geometry lets live.
+</p>
+
+
+<p>
+In the Spectre's branch (rotations by multiples of 30°, no reflections; the two kinds
+are the even and the odd turns) 4 519 134 polygons of 7 to
+14 edges are lopsided and seven can be surrounded.
+Five stop after one corona.
+One, with eight edges, tiles: arithmetic asks for at least
+four tiles to a period in as many orbits, and it has four
+orbits, eight tiles to a period, and no tiling with fewer.
+The one that is left is Tile(1,&nbsp;1) again, this time as the
+Spectre: between 2.6&nbsp;% and
+11.3&nbsp;% of the tiles of any tiling are odd turns, a
+period would need at least nine tiles, and none exists with up
+to eleven orbits.
+So the search for polygons that arithmetic forbids from tiling simply, with nothing
+assumed about how a tiling's statistics behave, finds the hat and the Spectre and, at
+these sizes, nothing else that has no period.
 </p>
 
 
