@@ -2526,8 +2526,8 @@ isohedral number is forced by arithmetic.
 <p>
 The same test can be run for a tile restricted to two of its kinds of copy, which is
 what a decoration of the edges does. In the hat's branch (copies turned by multiples
-of 60°, reflected or not) 1 504 509 polygons of 7 to
-14 edges are lopsided, six can be surrounded,
+of 60°, reflected or not) 11 676 915 polygons of 7 to
+15 edges are lopsided, six can be surrounded,
 five of them stop after one corona, and
 the one that is left is Tile(1,&nbsp;1): the hat. For it
 the equations say that between 2.9&nbsp;% and 12.7&nbsp;% of the tiles of any tiling
@@ -2698,9 +2698,9 @@ it forbids none.
 <th>can be surrounded</th><th>twice</th></tr></thead>
 <tbody>
 
-<tr><td>30°, every turn</td><td>6–14</td><td>33 279 555</td>
-<td>31 448 766</td><td>154 423</td>
-<td>4</td>
+<tr><td>30°, every turn</td><td>6–15</td><td>235 744 135</td>
+<td>229 397 537</td><td>513 296</td>
+<td>5</td>
 <td class="zero">0</td></tr>
 
 <tr><td>30°, the hat's turns (0°, ±60°, ±90°)</td><td>8–22</td><td>32 246 460</td>
@@ -2716,8 +2716,8 @@ it forbids none.
 </tbody></table></div>
 <div class="prose">
 <p>
-202 694 polygons are forbidden a period and are not already known not to
-tile. Four of them can be surrounded by
+561 567 polygons are forbidden a period and are not already known not to
+tile. Five of them can be surrounded by
 copies once, and none twice.
 So none of them tiles: at these sizes the polygons that could be
 proved aperiodic by their area alone do not exist.
@@ -2737,6 +2737,347 @@ sizes.
 </div>
 
 <div class="prose">
+
+
+
+<h3 id="heights">Two more dimensions: the hat's mirror images, from its outline</h3>
+<p>
+The equations above could not prove the hat aperiodic: its equation has solutions in
+fractions, and the published proof needs one more fact, that a tiling by hats uses its
+orientations in balance. There is a way to get that fact from the outline too. An edge of
+one of these polygons points in one of twelve directions, six up to sign. Count them
+separately — six coordinates instead of the plane's two — and a polygon closes up in all
+six exactly when it has as many edges pointing along each direction as against it. Call
+such a polygon <i>balanced</i>; the hat's equilateral relative Tile(1,&nbsp;1) is one, and
+so is about a third of all polygons with these angles. Every tiling by copies of a balanced
+polygon then lives in six dimensions: besides its position, each corner has two
+<i>heights</i>, of the kind Thurston attached to tilings by lozenges.
+</p>
+<p>
+The argument about areas goes through unchanged in six dimensions, and gives six equations
+between the proportions of the kinds of copy where the plane's four dimensions gave one.
+In a branch with two kinds of copy there are five proportions to find, so the equations
+generally determine them — or have no solution, and then the polygon cannot tile in that
+branch at all. For Tile(1,&nbsp;1) in the hat's branch they say that the share <i>h</i> of
+tiles of one hand satisfies
+9<i>h</i>² − 9<i>h</i> + 1 = 0 in every
+tiling whatever. The tiles of the rarer hand are 12.73% of
+all, one to every φ⁴ of the other with φ the golden ratio; and there is no period, because
+45 is not a square and a periodic tiling has a share that is a fraction.
+Smith, Myers, Kaplan and Goodman-Strauss obtain the same balance by counting kites, and
+remark that a path in four or six dimensions might be worth constructing; this is that
+path, and it needs no grid of kites, so it can be asked of any balanced polygon.
+Of the stored periodic tilings of balanced polygons, 3 578 were tested
+against it here and none is forbidden.
+</p>
+<p>
+That makes a search for the hat's mechanism itself: balanced polygons whose share is forced
+to be irrational, and which can be surrounded by copies. Polygons with a mirror line are a
+special case worth having. Such a polygon is its own mirror image, so the six equations
+cover its tilings by every isometry, with nothing left out. The same holds for a polygon
+that a third, a quarter or a sixth of a turn maps to itself: its copies are of few enough
+kinds whatever isometry places them.
+</p>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>balanced polygons</th><th>copies allowed</th><th>edges</th><th>how many</th>
+<th title="the equations have no solution: no tiling in the branch">cannot tile</th>
+<th title="the share of one kind of copy is forced to an irrational number: no periodic tiling in the branch">irrational share</th>
+<th>of those, can be surrounded</th></tr></thead>
+<tbody>
+
+<tr><td>every turn</td><td>the hat's branch</td><td>8–14</td><td>10 218 851</td>
+<td>5 541 840</td><td>427 545</td>
+<td>1: Tile(1,&nbsp;1)</td></tr>
+
+<tr><td>the hat's turns (0°, ±60°, ±90°)</td><td>the hat's branch</td><td>8–22</td><td>12 418 287</td>
+<td>5 854 816</td><td>721 759</td>
+<td>3: Tile(1,&nbsp;1), Tile(1,&nbsp;2), Tile(2,&nbsp;1)</td></tr>
+
+<tr><td>every turn</td><td>the Spectre's branch</td><td>8–14</td><td>10 218 851</td>
+<td>7 082 700</td><td>1 745 706</td>
+<td class="zero">0</td></tr>
+
+<tr><td>the hat's turns</td><td>the Spectre's branch</td><td>8–20</td><td>993 566</td>
+<td>515 291</td><td>203 304</td>
+<td class="zero">0</td></tr>
+
+<tr><td>every turn</td><td>the third branch</td><td>8–14</td><td>10 218 851</td>
+<td>7 041 742</td><td>725 784</td>
+<td class="zero">0</td></tr>
+
+<tr><td>the hat's turns</td><td>the third branch</td><td>8–20</td><td>993 566</td>
+<td>509 202</td><td>104 676</td>
+<td class="zero">0</td></tr>
+
+<tr><td>with a mirror line, every turn</td><td>every isometry</td><td>8–20</td><td>5 187 516</td>
+<td>3 979 486</td><td>588 995</td>
+<td class="zero">0</td></tr>
+
+<tr><td>with a turn of 120°, every turn</td><td>every isometry</td><td>12–27</td><td>16 170</td>
+<td>10 832</td><td>38</td>
+<td class="zero">0</td></tr>
+
+<tr><td>with a quarter turn, every turn</td><td>every isometry</td><td>8–36</td><td>2 595 966</td>
+<td>146 694</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>with a turn of 60°, every turn</td><td>every isometry</td><td>12–36</td><td>6 195</td>
+<td>5 064</td><td>9</td>
+<td class="zero">0</td></tr>
+
+</tbody></table></div>
+<div class="prose">
+<p>
+In a branch with two kinds of copy, most balanced polygons are settled by the equations alone: they cannot tile in the branch,
+or only without a period. Of those with an irrational share forced on
+them, three can be surrounded even
+once, and they are all
+of the hat's family: where a member of the family has edges of whole length, a straight
+corner divides them and the search meets it as an equilateral polygon, with the hat's own
+equation. It finds nothing else.
+So the mechanism that makes the hat aperiodic is not shared, at these sizes, by anything
+that is not a hat. (Two polygons whose equation has
+coefficients too large for the fast test were left unclassified; neither can be
+surrounded.)
+</p>
+</div>
+
+<div class="shapes plates">
+
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.516 -3.516 5.300 3.800" width="153" height="110"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L1.634,-1.366 L1.634,-2.366 L0.634,-2.366 L0.134,-3.232 L-0.732,-2.732 L-0.732,-1.732 L-1.732,-1.732 L-2.232,-0.866 L-1.366,-0.366 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L1.634,-1.366 L1.634,-2.366 L0.634,-2.366 L0.134,-3.232 L-0.732,-2.732 L-0.732,-1.732 L-1.732,-1.732 L-2.232,-0.866 L-1.366,-0.366 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>Tile(1,&nbsp;1), 14 edges.</b>
+  Share of one hand: a root of 9<i>h</i>² − 9<i>h</i> + 1.
+  Surrounded eight times and more, edge to edge.</div></div>
+
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.934 -3.800 6.270 6.136" width="112" height="110"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L3.000,-1.732 L2.134,-2.232 L1.268,-1.732 L0.768,-2.598 L0.268,-3.464 L-0.732,-3.464 L-1.732,-3.464 L-1.732,-2.464 L-2.598,-1.964 L-2.098,-1.098 L-1.598,-0.232 L-2.098,0.634 L-2.598,1.500 L-1.732,2.000 L-0.866,1.500 L-0.000,1.000Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L3.000,-1.732 L2.134,-2.232 L1.268,-1.732 L0.768,-2.598 L0.268,-3.464 L-0.732,-3.464 L-1.732,-3.464 L-1.732,-2.464 L-2.598,-1.964 L-2.098,-1.098 L-1.598,-0.232 L-2.098,0.634 L-2.598,1.500 L-1.732,2.000 L-0.866,1.500 L-0.000,1.000Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>Tile(1,&nbsp;2), 20 edges.</b>
+  Share of one hand: a root of 9<i>h</i>² − 9<i>h</i> + 1.
+  Surrounded eight times and more, edge to edge.</div></div>
+
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-3.196 -5.428 8.660 5.892" width="162" height="110"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L4.134,-2.232 L4.134,-3.232 L3.134,-3.232 L2.134,-3.232 L1.634,-4.098 L1.134,-4.964 L0.268,-4.464 L0.268,-3.464 L-0.732,-3.464 L-1.732,-3.464 L-2.232,-2.598 L-2.732,-1.732 L-1.866,-1.232 L-1.000,-1.732 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L4.134,-2.232 L4.134,-3.232 L3.134,-3.232 L2.134,-3.232 L1.634,-4.098 L1.134,-4.964 L0.268,-4.464 L0.268,-3.464 L-0.732,-3.464 L-1.732,-3.464 L-2.232,-2.598 L-2.732,-1.732 L-1.866,-1.232 L-1.000,-1.732 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>Tile(2,&nbsp;1), 22 edges.</b>
+  Share of one hand: a root of 9<i>h</i>² − 9<i>h</i> + 1.
+  Surrounded eight times and more, edge to edge.</div></div>
+
+</div>
+
+<div class="prose">
+
+
+
+<h3 id="autocorrelation">The same test in every ring, by linear algebra</h3>
+<p>
+The six equations of the last section are quadratic in the proportions of the kinds of
+copy, and to get anything out of them the unknowns have to be eliminated, which is slow
+and was only done for two kinds of copy. Part of them needs no elimination. Let the
+branch's own turns and reflections act on the equations and add up the results: what
+is left involves the proportions <i>x</i> only through sums like
+<i>x</i><sub>1</sub><i>x</i><sub>2</sub> + <i>x</i><sub>2</sub><i>x</i><sub>3</sub> + … over
+pairs of kinds that differ by the same motion — the <i>autocorrelation</i> of the
+proportions — and it is linear in those sums. So a tiling's autocorrelation lies in the
+kernel of a matrix of whole numbers computed from the outline, and two things can be read
+off that matrix by its rank alone. If it forces the proportions to add up to nothing, the
+polygon does not tile in the branch. And it can force a statistic such as (plain copies −
+mirror images)² to a definite fraction of the whole; if that fraction is not the square of
+a fraction, no tiling in the branch is periodic. For Tile(1,&nbsp;1) in the hat's branch
+the matrix has five columns and rank two, and the forced fraction is
+5/9: the hat's aperiodicity again, as a
+rank computation. (For turns of a third, a quarter or a sixth the same works with sums of
+two squares and their relatives in place of squares.) None of 4 934
+stored periodic tilings at 30° is forbidden by it.
+</p>
+<p>
+What makes this more than a second proof is that it costs ten microseconds a polygon and
+works in any ring of directions, for any group of motions. In rings finer than 30° there
+are more equations than unknowns, and a polygon taken at random fails them outright.
+And at 30° itself it reaches what the last section could not: polygons
+without any symmetry, placed by every isometry. Of 10 218 851 balanced
+polygons with 8 to 14 edges,
+3 578 are barred from every periodic tiling by one forced
+statistic — and not one of them can be surrounded by copies
+even once.
+</p>
+
+<p>
+The kernel of the matrix is still too generous, because an autocorrelation is not any
+vector: it is made of products of proportions, so each entry is non-negative, none exceeds
+the entry for a kind with itself, and certain signed sums of it are squares. Those are
+linear inequalities, and with them the kernel shrinks to a polytope. If the polytope is
+empty the polygon does not tile in the branch — and the proof is a single row of whole
+numbers, found by a linear program and checked exactly. This is where most of the power
+is. With every isometry the rank alone settles few polygons, since ten unknowns against
+three equations leave seven dimensions; the polytope is empty for most of them. Over the
+rings below, with every isometry, 19 976 834 of 24 956 603
+balanced polygons that do not tile by a criterion
+(80%) are shown not to tile at all,
+at a few microseconds each.
+</p>
+<p>
+The polytope also says something about the Spectre that the kernel could not. For
+Tile(1,&nbsp;1) with turns only it is a segment. Along it the statistic (tiles at even
+multiples of 30° − tiles at odd multiples)² runs from
+3/5 to
+9/13 of the whole, and the
+Spectre tiling, whose statistics are unchanged by a turn of 60°, sits exactly at the lower
+end: its odd tiles are one in 5 + √15, and (1 − 2/(5 + √15))² is
+3/5. So a tiling by Spectres
+that has that symmetry in its statistics is forced to an irrational proportion and cannot
+be periodic. But the segment has rational points too, and so does the whole surface that
+the six-dimensional lift allows: proportions such as 2 : 8 : 0 : 9 : 1 : 7 for the six
+orientations pass every area identity there is. What forbids a periodic tiling by Spectres
+is not arithmetic of areas, and no test of this kind will find the next tile of that sort;
+only the complete searches below can.
+</p>
+
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>ring</th><th>copies allowed</th>
+<th title="classes of pairs of kinds: the unknown autocorrelation">unknowns</th>
+<th title="coordinates the group leaves invariant: the rows of the matrix">equations</th>
+<th>edges</th><th>balanced polygons</th>
+<th title="the matrix forces the proportions to vanish, or leaves no non-negative autocorrelation">cannot tile</th>
+<th title="a statistic forced to a value no rational proportions can give">no periodic tiling</th>
+<th>of those, can be surrounded</th></tr></thead>
+<tbody>
+
+<tr><td>36°</td><td>every isometry</td><td>8</td><td>1</td>
+<td>8–14</td><td>1 853 780</td><td>639 066</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>30°</td><td>every isometry</td><td>10</td><td>3</td>
+<td>8–14</td><td>10 218 851</td><td>7 041 782</td><td>3 578</td>
+<td class="zero">0</td></tr>
+
+<tr><td>25.7143°</td><td>every isometry</td><td>11</td><td>4</td>
+<td>8–12</td><td>722 808</td><td>499 549</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>every isometry</td><td>13</td><td>8</td>
+<td>8–12</td><td>1 743 912</td><td>1 484 446</td><td>354</td>
+<td class="zero">0</td></tr>
+
+<tr><td>20°</td><td>every isometry</td><td>14</td><td>10</td>
+<td>8–12</td><td>3 579 882</td><td>3 144 523</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>every isometry</td><td>16</td><td>16</td>
+<td>8–12</td><td>7 184 101</td><td>6 521 418</td><td>17 742</td>
+<td class="zero">0</td></tr>
+
+<tr><td>15°</td><td>every isometry</td><td>19</td><td>29</td>
+<td>6–10</td><td>215 155</td><td>166 446</td><td>332</td>
+<td class="zero">0</td></tr>
+
+<tr><td>12°</td><td>every isometry</td><td>23</td><td>56</td>
+<td>6–10</td><td>591 274</td><td>479 604</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>30°</td><td>turns only</td><td>4</td><td>3</td>
+<td>8–14</td><td>10 218 851</td><td>8 476 925</td><td>735 542</td>
+<td class="zero">0</td></tr>
+
+<tr><td>30°</td><td>the hat's branch</td><td>5</td><td>4</td>
+<td>8–14</td><td>10 218 851</td><td>8 576 585</td><td>101 674</td>
+<td>1: Tile(1,&nbsp;1)</td></tr>
+
+<tr><td>30°</td><td>the third branch</td><td>5</td><td>4</td>
+<td>8–14</td><td>10 218 851</td><td>8 713 781</td><td>253 483</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>turns only</td><td>5</td><td>10</td>
+<td>8–12</td><td>1 743 912</td><td>1 593 847</td><td>284</td>
+<td class="zero">0</td></tr>
+
+<tr><td>20°</td><td>turns only</td><td>5</td><td>14</td>
+<td>8–12</td><td>3 579 882</td><td>3 328 937</td><td>2</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>turns only</td><td>6</td><td>22</td>
+<td>8–12</td><td>7 184 101</td><td>6 742 295</td><td>8 023</td>
+<td class="zero">0</td></tr>
+
+<tr><td>15°</td><td>turns only</td><td>7</td><td>43</td>
+<td>6–10</td><td>215 155</td><td>177 164</td><td>171</td>
+<td class="zero">0</td></tr>
+
+<tr><td>12°</td><td>turns only</td><td>8</td><td>91</td>
+<td>6–10</td><td>591 274</td><td>501 584</td><td>0</td>
+<td class="zero">0</td></tr>
+
+</tbody></table></div>
+<div class="prose">
+<p>
+Across these rings 1 121 185 polygons have the hat's kind of obstruction
+to a period, and
+the only ones that can be surrounded are the hat's family. So the obstruction
+is common; what is rare is having it and fitting together at all.
+</p>
+
+<p>
+A polygon that "cannot tile" needs no further look, so a search of a branch can skip it:
+with turns only, in the rings finer than 30°, that is nineteen polygons in twenty, and the
+search reaches polygons with two more edges than before. These are complete searches of the balanced polygons of a branch — a
+tile with any kind of order, arithmetic or not, would be left over as undecided.
+Nothing is: every polygon that can be surrounded tiles
+periodically or fails a few coronas out.
+</p>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>ring</th><th>copies allowed</th><th>edges</th><th>balanced polygons</th>
+<th title="Conway or Beauquier–Nivat criterion">tile by criterion</th>
+<th>ruled out by the matrix</th><th>one orbit of tiles</th><th>other, with a first corona</th>
+<th>periodic</th><th>do not tile</th><th>undecided</th></tr></thead>
+<tbody>
+
+<tr><td>30°</td><td>every isometry</td><td>8–12</td><td>249 449</td>
+<td>24 795</td><td>150 642</td><td>8 641</td><td>103</td>
+<td>100</td><td>3</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>every isometry</td><td>8–12</td><td>1 743 912</td>
+<td>104 099</td><td>1 484 446</td><td>30 795</td><td>162</td>
+<td>162</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>20°</td><td>every isometry</td><td>12–12</td><td>3 525 726</td>
+<td>172 321</td><td>3 106 800</td><td>51 015</td><td>191</td>
+<td>188</td><td>3</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>every isometry</td><td>8–12</td><td>7 184 101</td>
+<td>318 901</td><td>6 521 418</td><td>79 986</td><td>230</td>
+<td>229</td><td>1</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>turns only</td><td>8–14</td><td>114 717 387</td>
+<td>1 555 762</td><td>111 161 233</td><td>2 689</td><td>175</td>
+<td>175</td><td>0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>20°</td><td>turns only</td><td>12–12</td><td>3 525 726</td>
+<td>172 321</td><td>3 282 684</td><td>1 064</td><td>48</td>
+<td>47</td><td>1</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>turns only</td><td>8–12</td><td>7 184 101</td>
+<td>318 901</td><td>6 717 721</td><td>501</td><td>79</td>
+<td>78</td><td>1</td>
+<td class="zero">0</td></tr>
+
+<tr><td>15°</td><td>turns only</td><td>8–12</td><td>21 103 533</td>
+<td>779 986</td><td>20 068 799</td><td>2 781</td><td>109</td>
+<td>108</td><td>1</td>
+<td class="zero">0</td></tr>
+
+<tr><td>12°</td><td>turns only</td><td>8–10</td><td>591 169</td>
+<td>83 567</td><td>501 584</td><td>140</td><td>20</td>
+<td>19</td><td>1</td>
+<td class="zero">0</td></tr>
+
+</tbody></table></div>
+<div class="prose">
+
 
 
 
