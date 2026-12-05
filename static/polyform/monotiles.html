@@ -1995,10 +1995,10 @@ was compared on.
 <td>77</td><td>6</td><td>1</td></tr>
 
 <tr><td>30°</td><td>turns of 60° and 120° only</td><td>1</td>
-<td>6–18</td><td>2 875 495</td><td>314 277</td>
-<td>1</td><td>92 757</td><td>4 753</td>
-<td>4 598</td><td>32</td>
-<td>155</td><td>3</td><td class="zero">0</td></tr>
+<td>6–19</td><td>10 397 313</td><td>623 986</td>
+<td>1</td><td>159 484</td><td>6 665</td>
+<td>6 458</td><td>32</td>
+<td>205</td><td>3</td><td>2</td></tr>
 
 <tr><td>45°</td><td>right angles only</td><td>1</td>
 <td>4–22</td><td>69 562</td><td>41 332</td>
@@ -2083,8 +2083,8 @@ was compared on.
 <p>
 Counting a polygon once for each row it appears in (one with 60° turns is a polygon of the
 30° ring and of the 15° ring, and the hat's turns are among all turns), that is
-24 926 108 polygons and
-285 125 779 pairs of a polygon and a branch.
+32 447 926 polygons and
+292 647 597 pairs of a polygon and a branch.
 
 The unsettled pairs are
 Tile(1,&nbsp;1)
@@ -2099,10 +2099,14 @@ the hat's family, its two kinds of edge in that ratio; the hat
 (30°, two lengths) in
 2 branches.
 These are the known monotiles, found again with no arithmetic to point at them.
- 1 further pair is unsettled and
+ 3 further pairs are unsettled and
 listed in the data (<code>data/equilateral/free-*.jsonl</code>):
 the 23-gon with turns 0 2 2 0 2 10 2 0 2 10 2 0 10 2 2 2 2 10 0 2 10 10 2 (in units of 30°)
-with every placement, which has 73 ways to sit beside a copy of itself.
+with every placement, which has 73 ways to sit beside a copy of itself; 
+the 19-gon with turns 2 2 4 10 2 2 10 2 10 2 10 4 2 2 10 2 10 2 8 (in units of 30°)
+with every placement; 
+the 19-gon with turns 2 2 4 10 2 8 2 10 4 10 2 4 10 2 2 8 2 2 10 (in units of 30°)
+with every placement.
 
 
 
@@ -2152,6 +2156,9 @@ the 16-gon with turns 0 2 0 2 2 2 0 10 0 10 4 2 0 2 2 10 (units of 30°),
 no periodic tiling with 4 orbits of tiles or fewer; 
 the 17-gon with turns 0 2 2 2 8 2 2 2 8 4 0 2 10 4 10 4 10 (units of 30°),
 3 rings, 20 ways to sit beside a copy, and
+no periodic tiling with 4 orbits of tiles or fewer; 
+the 19-gon with turns 0 0 0 2 0 2 10 2 0 2 2 10 0 2 0 2 0 10 4 (units of 30°),
+3 rings, 24 ways to sit beside a copy, and
 no periodic tiling with 4 orbits of tiles or fewer; 
 the 12-gon with turns 1 1 1 3 1 7 1 1 3 9 3 9 (units of 36°),
 3 rings, 121 ways to sit beside a copy, and
@@ -2321,16 +2328,16 @@ might gain from sides that are slid against each other, and that is not searched
 
 
 <p>
-The same count, every neighbour allowed, was then made for all 384 polygons
+The same count, every neighbour allowed, was then made for all 432 polygons
 of the one-length sweeps that do not tile although their neighbours survive the pruning
-&mdash; the ones that look most like tilers. 76 have
-exactly 1 ring, 247 have
-exactly 2 rings, 51 have
-exactly 3 rings, 2 have
+&mdash; the ones that look most like tilers. 104 have
+exactly 1 ring, 263 have
+exactly 2 rings, 53 have
+exactly 3 rings, 3 have
 exactly 4 rings, 1 has
-exactly 6 rings; for 7 the search one ring deeper did not
-finish. For 240 of them that is more than the neighbours of a tiling allow.
-Those with four or more are below. And for the 56 with three rings or more
+exactly 6 rings; for 8 the search one ring deeper did not
+finish. For 251 of them that is more than the neighbours of a tiling allow.
+Those with four or more are below. And for the 60 with three rings or more
 the count was made again with copies allowed half a step out of line: none gains a
 ring that way.
 </p>
@@ -2342,6 +2349,8 @@ ring that way.
 <div class="cap"><b>4 or more rings</b>, 12 edges<br>turns 1 1 1 3 1 7 1 1 3 9 3 9 (36°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.210 -1.942 3.920 3.018" width="117" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L0.000,-1.732 L-1.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.000,-0.000 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L0.000,-1.732 L-1.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.000,-0.000 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>4 rings</b>, 12 edges<br>turns 2 2 4 8 2 4 8 2 4 10 4 10 (30°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-0.830 -5.526 6.160 5.856" width="95" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L4.500,-2.598 L5.000,-3.464 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L1.500,-4.330 L0.500,-4.330 L-0.000,-3.464 L-0.500,-2.598 L-0.000,-1.732 L0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L4.500,-2.598 L5.000,-3.464 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L1.500,-4.330 L0.500,-4.330 L-0.000,-3.464 L-0.500,-2.598 L-0.000,-1.732 L0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>4 rings</b>, 19 edges<br>turns 0 0 0 2 0 2 10 2 0 2 2 10 0 2 0 2 0 10 4 (30°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.480 -5.676 8.960 6.156" width="131" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L5.500,-2.598 L6.000,-3.464 L5.500,-4.330 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L3.000,-3.464 L2.500,-2.598 L1.500,-2.598 L1.000,-3.464 L-0.000,-3.464 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L5.500,-2.598 L6.000,-3.464 L5.500,-4.330 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L3.000,-3.464 L2.500,-2.598 L1.500,-2.598 L1.000,-3.464 L-0.000,-3.464 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>4 rings</b>, 24 edges<br>turns 0 0 0 2 0 0 0 2 2 10 2 2 2 10 10 10 2 2 10 2 2 2 10 2 (30°)</div></div>
 
@@ -2358,7 +2367,7 @@ looked for the fewest, by pairing the edges of that many labelled copies &mdash;
 edge, and for a polygon with no symmetry of its own an exhausted search with fewer copies
 is a proof that fewer will not do. Among the one-length polygons above that were examined
 this way, with every placement allowed (a polygon counted once for each row it is in):
-2 with 1 orbit, 5 733 with 2 orbits, 407 with 3 orbits, 49 with 4 orbits, 5 with 5 orbits, 4 with 6 orbits, 5 with 8 orbits.
+2 with 1 orbit, 7 523 with 2 orbits, 462 with 3 orbits, 63 with 4 orbits, 5 with 5 orbits, 4 with 6 orbits, 6 with 8 orbits.
 Those that need five or more:
 </p>
 </div>
@@ -2371,6 +2380,8 @@ Those that need five or more:
 <div class="cap"><b>8 orbits</b>, 8 tiles to a period<br>17 edges, turns 2 2 4 10 2 10 2 10 2 4 10 2 2 10 2 2 8 (30°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-4.330 -2.928 6.160 4.124" width="134" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L-0.500,-0.866 L-1.000,-1.732 L-2.000,-1.732 L-2.500,-2.598 L-3.500,-2.598 L-4.000,-1.732 L-3.000,-1.732 L-2.500,-0.866 L-3.000,-0.000 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L-0.500,-0.866 L-1.000,-1.732 L-2.000,-1.732 L-2.500,-2.598 L-3.500,-2.598 L-4.000,-1.732 L-3.000,-1.732 L-2.500,-0.866 L-3.000,-0.000 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>8 orbits</b>, 32 tiles to a period<br>17 edges, turns 2 2 4 10 10 2 10 2 2 4 10 10 4 10 2 2 10 (30°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-4.390 -4.720 7.280 5.110" width="128" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L0.500,-2.598 L-0.500,-2.598 L-1.000,-3.464 L-2.000,-3.464 L-2.500,-4.330 L-3.500,-4.330 L-4.000,-3.464 L-3.000,-3.464 L-2.500,-2.598 L-3.000,-1.732 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L0.500,-2.598 L-0.500,-2.598 L-1.000,-3.464 L-2.000,-3.464 L-2.500,-4.330 L-3.500,-4.330 L-4.000,-3.464 L-3.000,-3.464 L-2.500,-2.598 L-3.000,-1.732 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>8 orbits</b>, 16 tiles to a period<br>19 edges, turns 0 2 2 2 10 2 10 2 10 2 2 4 10 10 4 10 2 10 2 (30°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-1.312 -4.642 4.624 5.820" width="72" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L3.000,-1.732 L2.500,-2.598 L2.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L0.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L3.000,-1.732 L2.500,-2.598 L2.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L0.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>6 orbits</b> (not proved least), 6 tiles to a period<br>16 edges, turns 0 2 0 2 0 10 4 2 0 2 8 2 0 2 4 10 (30°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-1.312 -4.642 4.124 5.820" width="64" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L1.500,-2.598 L1.000,-3.464 L0.500,-4.330 L-0.500,-4.330 L0.000,-3.464 L-0.500,-2.598 L-1.000,-1.732 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L1.500,-2.598 L1.000,-3.464 L0.500,-4.330 L-0.500,-4.330 L0.000,-3.464 L-0.500,-2.598 L-1.000,-1.732 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
@@ -2406,6 +2417,123 @@ Two-length polygons are where the hat itself lives: its sides are 1 and √3 lon
 turns of 60° and 90°, and one side of length 2 that counts here as two edges in a line,
 fourteen in all. The same family at 36° has edges 1 and the golden ratio, the lengths of
 the Penrose tiles.
+</p>
+
+
+
+
+<h3 id="lopsided">What the boundary alone decides</h3>
+<p>
+The identity of the section on arithmetic was proved for the tiles of a period. Half
+of it needs no period. The two shadows of a tiling are maps of the plane; shrink the
+tiling and they converge, the area each tile contributes passes to the limit, and at
+almost every point the limit is flat. So the shares of the four kinds of copy &mdash;
+turned by an even or an odd number of 30° steps, reflected or not &mdash; satisfy the
+same equations near almost every point of <em>any</em> tiling, as real numbers. The
+proof is in <code>docs/notes/area-norm.md</code>, section 2c.
+</p>
+<p>
+That turns integer arithmetic on a polygon's boundary into statements about all of its
+tilings. Two inequalities each say that the equations have no solution: the polygon
+does not tile, periodically or otherwise, in any mixture of its copies. A third says
+that solutions exist but none is simple: one kind of copy alone is ruled out, and so is
+every even mixture of two kinds or of all four. Call such a polygon <em>lopsided</em>.
+If it has no symmetry, no tiling of it has fewer than three orbits of tiles, and the
+least number the equations allow can be much larger; a lopsided polygon that tiles has
+a large isohedral number or no period at all.
+</p>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>edges</th><th>polygons</th><th title="tile by the Conway or the Beauquier–Nivat criterion">tile by a criterion</th>
+<th title="either inequality">proved not to tile</th><th>lopsided</th>
+<th title="lopsided polygons that can be surrounded once">can be surrounded</th>
+<th title="of those: no second corona, or no tiling by a deeper search">do not tile</th><th>tile</th><th>?</th></tr></thead>
+<tbody>
+
+<tr><td>7</td><td>69</td><td>32</td><td>12</td>
+<td>2</td><td>1</td><td>1</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>8</td><td>418</td><td>184</td><td>60</td>
+<td>5</td><td>0</td><td>0</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>9</td><td>2 210</td><td>359</td><td>522</td>
+<td>143</td><td>0</td><td>0</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>10</td><td>14 024</td><td>2 384</td><td>3 005</td>
+<td>502</td><td>0</td><td>0</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>11</td><td>89 075</td><td>4 121</td><td>26 635</td>
+<td>7 507</td><td>0</td><td>0</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>12</td><td>597 581</td><td>31 457</td><td>158 128</td>
+<td>32 689</td><td>0</td><td>0</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>13</td><td>4 076 855</td><td>44 250</td><td>1 370 605</td>
+<td>390 404</td><td>6</td><td>6</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>14</td><td>28 499 301</td><td>384 818</td><td>8 613 955</td>
+<td>1 919 074</td><td>6</td><td>5</td>
+<td>1</td>
+<td class="zero">0</td></tr>
+
+<tr class="mark"><td>all</td><td>33 279 533</td><td>467 605</td>
+<td>10 172 922</td><td>2 350 326</td><td>13</td>
+<td>12</td><td>1</td><td>0</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>
+Every simple polygon with unit edges and 30° turns, every kind of copy allowed. Of the
+28 499 301 with 14 edges, 8 613 955 are
+proved not to tile by one of the two inequalities (3 991 560 by the
+first, 4 622 395 by the second), with no search.
+Lopsided polygons are common, and almost none can be surrounded even once:
+13 of 2 350 326.
+Of those, one
+tiles.
+</p>
+</div>
+<div class="shapes plates">
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.538 -4.038 5.710 4.344" width="145" height="110"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.866,-0.500 L2.000,-1.000 L2.000,-2.000 L1.500,-2.866 L1.000,-3.732 L0.134,-3.232 L-0.732,-2.732 L-1.732,-2.732 L-2.232,-1.866 L-1.366,-1.366 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.866,-0.500 L2.000,-1.000 L2.000,-2.000 L1.500,-2.866 L1.000,-3.732 L0.134,-3.232 L-0.732,-2.732 L-1.732,-2.732 L-2.232,-1.866 L-1.366,-1.366 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>14 edges</b><br>arithmetic allows no tiling with fewer than
+  three orbits</div></div>
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape patch" role="img" viewBox="-10.771 -10.771 21.543 21.543" width="300" height="300"><path d="M-3.888,-11.293 L-2.888,-11.293 L-1.888,-11.293 L-1.022,-11.793 L-1.888,-12.293 L-1.888,-13.293 L-2.388,-14.159 L-2.888,-15.025 L-3.754,-14.525 L-4.620,-14.025 L-5.620,-14.025 L-6.120,-13.159 L-5.254,-12.659 L-4.388,-12.159Z M-2.156,-4.829 L-1.156,-4.829 L-0.156,-4.829 L0.710,-5.329 L-0.156,-5.829 L-0.156,-6.829 L-0.656,-7.695 L-1.156,-8.561 L-2.022,-8.061 L-2.888,-7.561 L-3.888,-7.561 L-4.388,-6.695 L-3.522,-6.195 L-2.656,-5.695Z M-0.424,1.635 L0.576,1.635 L1.576,1.635 L2.442,1.135 L1.576,0.635 L1.576,-0.365 L1.076,-1.231 L0.576,-2.097 L-0.290,-1.597 L-1.156,-1.097 L-2.156,-1.097 L-2.656,-0.231 L-1.790,0.269 L-0.924,0.769Z M1.308,8.099 L2.308,8.099 L3.308,8.099 L4.174,7.599 L3.308,7.099 L3.308,6.099 L2.808,5.233 L2.308,4.367 L1.442,4.867 L0.576,5.367 L-0.424,5.367 L-0.924,6.233 L-0.058,6.733 L0.808,7.233Z M3.040,14.563 L4.040,14.563 L5.040,14.563 L5.906,14.063 L5.040,13.563 L5.040,12.563 L4.540,11.697 L4.040,10.831 L3.174,11.331 L2.308,11.831 L1.308,11.831 L0.808,12.697 L1.674,13.197 L2.540,13.697Z M-0.156,-5.829 L0.710,-5.329 L1.576,-4.829 L2.576,-4.829 L2.076,-5.695 L2.576,-6.561 L2.576,-7.561 L2.576,-8.561 L1.576,-8.561 L0.576,-8.561 L-0.290,-9.061 L-1.156,-8.561 L-0.656,-7.695 L-0.156,-6.829Z M1.576,0.635 L2.442,1.135 L3.308,1.635 L4.308,1.635 L3.808,0.769 L4.308,-0.097 L4.308,-1.097 L4.308,-2.097 L3.308,-2.097 L2.308,-2.097 L1.442,-2.597 L0.576,-2.097 L1.076,-1.231 L1.576,-0.365Z M-14.352,11.831 L-13.486,12.331 L-12.620,12.831 L-11.620,12.831 L-12.120,11.965 L-11.620,11.099 L-11.620,10.099 L-11.620,9.099 L-12.620,9.099 L-13.620,9.099 L-14.486,8.599 L-15.352,9.099 L-14.852,9.965 L-14.352,10.831Z M3.308,7.099 L4.174,7.599 L5.040,8.099 L6.040,8.099 L5.540,7.233 L6.040,6.367 L6.040,5.367 L6.040,4.367 L5.040,4.367 L4.040,4.367 L3.174,3.867 L2.308,4.367 L2.808,5.233 L3.308,6.099Z M5.040,13.563 L5.906,14.063 L6.772,14.563 L7.772,14.563 L7.272,13.697 L7.772,12.831 L7.772,11.831 L7.772,10.831 L6.772,10.831 L5.772,10.831 L4.906,10.331 L4.040,10.831 L4.540,11.697 L5.040,12.563Z M-0.156,-11.293 L-0.656,-10.427 L-1.156,-9.561 L-1.156,-8.561 L-0.290,-9.061 L0.576,-8.561 L1.576,-8.561 L2.576,-8.561 L2.576,-9.561 L2.576,-10.561 L3.076,-11.427 L2.576,-12.293 L1.710,-11.793 L0.844,-11.293Z M1.576,-4.829 L1.076,-3.963 L0.576,-3.097 L0.576,-2.097 L1.442,-2.597 L2.308,-2.097 L3.308,-2.097 L4.308,-2.097 L4.308,-3.097 L4.308,-4.097 L4.808,-4.963 L4.308,-5.829 L3.442,-5.329 L2.576,-4.829Z M-14.352,6.367 L-14.852,7.233 L-15.352,8.099 L-15.352,9.099 L-14.486,8.599 L-13.620,9.099 L-12.620,9.099 L-11.620,9.099 L-11.620,8.099 L-11.620,7.099 L-11.120,6.233 L-11.620,5.367 L-12.486,5.867 L-13.352,6.367Z M3.308,1.635 L2.808,2.501 L2.308,3.367 L2.308,4.367 L3.174,3.867 L4.040,4.367 L5.040,4.367 L6.040,4.367 L6.040,3.367 L6.040,2.367 L6.540,1.501 L6.040,0.635 L5.174,1.135 L4.308,1.635Z M5.040,8.099 L4.540,8.965 L4.040,9.831 L4.040,10.831 L4.906,10.331 L5.772,10.831 L6.772,10.831 L7.772,10.831 L7.772,9.831 L7.772,8.831 L8.272,7.965 L7.772,7.099 L6.906,7.599 L6.040,8.099Z M5.308,-5.829 L5.808,-6.695 L6.308,-7.561 L6.308,-8.561 L5.442,-8.061 L4.576,-8.561 L3.576,-8.561 L2.576,-8.561 L2.576,-7.561 L2.576,-6.561 L2.076,-5.695 L2.576,-4.829 L3.442,-5.329 L4.308,-5.829Z M-10.620,5.367 L-10.120,4.501 L-9.620,3.635 L-9.620,2.635 L-10.486,3.135 L-11.352,2.635 L-12.352,2.635 L-13.352,2.635 L-13.352,3.635 L-13.352,4.635 L-13.852,5.501 L-13.352,6.367 L-12.486,5.867 L-11.620,5.367Z M7.040,0.635 L7.540,-0.231 L8.040,-1.097 L8.040,-2.097 L7.174,-1.597 L6.308,-2.097 L5.308,-2.097 L4.308,-2.097 L4.308,-1.097 L4.308,-0.097 L3.808,0.769 L4.308,1.635 L5.174,1.135 L6.040,0.635Z M-8.888,11.831 L-8.388,10.965 L-7.888,10.099 L-7.888,9.099 L-8.754,9.599 L-9.620,9.099 L-10.620,9.099 L-11.620,9.099 L-11.620,10.099 L-11.620,11.099 L-12.120,11.965 L-11.620,12.831 L-10.754,12.331 L-9.888,11.831Z M8.772,7.099 L9.272,6.233 L9.772,5.367 L9.772,4.367 L8.906,4.867 L8.040,4.367 L7.040,4.367 L6.040,4.367 L6.040,5.367 L6.040,6.367 L5.540,7.233 L6.040,8.099 L6.906,7.599 L7.772,7.099Z M10.504,13.563 L11.004,12.697 L11.504,11.831 L11.504,10.831 L10.638,11.331 L9.772,10.831 L8.772,10.831 L7.772,10.831 L7.772,11.831 L7.772,12.831 L7.272,13.697 L7.772,14.563 L8.638,14.063 L9.504,13.563Z M5.308,-11.293 L4.442,-11.793 L3.576,-12.293 L2.576,-12.293 L3.076,-11.427 L2.576,-10.561 L2.576,-9.561 L2.576,-8.561 L3.576,-8.561 L4.576,-8.561 L5.442,-8.061 L6.308,-8.561 L5.808,-9.427 L5.308,-10.293Z M-10.620,-0.097 L-11.486,-0.597 L-12.352,-1.097 L-13.352,-1.097 L-12.852,-0.231 L-13.352,0.635 L-13.352,1.635 L-13.352,2.635 L-12.352,2.635 L-11.352,2.635 L-10.486,3.135 L-9.620,2.635 L-10.120,1.769 L-10.620,0.903Z M7.040,-4.829 L6.174,-5.329 L5.308,-5.829 L4.308,-5.829 L4.808,-4.963 L4.308,-4.097 L4.308,-3.097 L4.308,-2.097 L5.308,-2.097 L6.308,-2.097 L7.174,-1.597 L8.040,-2.097 L7.540,-2.963 L7.040,-3.829Z M-8.888,6.367 L-9.754,5.867 L-10.620,5.367 L-11.620,5.367 L-11.120,6.233 L-11.620,7.099 L-11.620,8.099 L-11.620,9.099 L-10.620,9.099 L-9.620,9.099 L-8.754,9.599 L-7.888,9.099 L-8.388,8.233 L-8.888,7.367Z M8.772,1.635 L7.906,1.135 L7.040,0.635 L6.040,0.635 L6.540,1.501 L6.040,2.367 L6.040,3.367 L6.040,4.367 L7.040,4.367 L8.040,4.367 L8.906,4.867 L9.772,4.367 L9.272,3.501 L8.772,2.635Z M10.504,8.099 L9.638,7.599 L8.772,7.099 L7.772,7.099 L8.272,7.965 L7.772,8.831 L7.772,9.831 L7.772,10.831 L8.772,10.831 L9.772,10.831 L10.638,11.331 L11.504,10.831 L11.004,9.965 L10.504,9.099Z M-12.084,-14.025 L-13.084,-14.025 L-14.084,-14.025 L-14.950,-13.525 L-14.084,-13.025 L-14.084,-12.025 L-13.584,-11.159 L-13.084,-10.293 L-12.218,-10.793 L-11.352,-11.293 L-10.352,-11.293 L-9.852,-12.159 L-10.718,-12.659 L-11.584,-13.159Z M-10.352,-7.561 L-11.352,-7.561 L-12.352,-7.561 L-13.218,-7.061 L-12.352,-6.561 L-12.352,-5.561 L-11.852,-4.695 L-11.352,-3.829 L-10.486,-4.329 L-9.620,-4.829 L-8.620,-4.829 L-8.120,-5.695 L-8.986,-6.195 L-9.852,-6.695Z M7.308,-12.293 L6.308,-12.293 L5.308,-12.293 L4.442,-11.793 L5.308,-11.293 L5.308,-10.293 L5.808,-9.427 L6.308,-8.561 L7.174,-9.061 L8.040,-9.561 L9.040,-9.561 L9.540,-10.427 L8.674,-10.927 L7.808,-11.427Z M-8.620,-1.097 L-9.620,-1.097 L-10.620,-1.097 L-11.486,-0.597 L-10.620,-0.097 L-10.620,0.903 L-10.120,1.769 L-9.620,2.635 L-8.754,2.135 L-7.888,1.635 L-6.888,1.635 L-6.388,0.769 L-7.254,0.269 L-8.120,-0.231Z M9.040,-5.829 L8.040,-5.829 L7.040,-5.829 L6.174,-5.329 L7.040,-4.829 L7.040,-3.829 L7.540,-2.963 L8.040,-2.097 L8.906,-2.597 L9.772,-3.097 L10.772,-3.097 L11.272,-3.963 L10.406,-4.463 L9.540,-4.963Z M-6.888,5.367 L-7.888,5.367 L-8.888,5.367 L-9.754,5.867 L-8.888,6.367 L-8.888,7.367 L-8.388,8.233 L-7.888,9.099 L-7.022,8.599 L-6.156,8.099 L-5.156,8.099 L-4.656,7.233 L-5.522,6.733 L-6.388,6.233Z M10.772,0.635 L9.772,0.635 L8.772,0.635 L7.906,1.135 L8.772,1.635 L8.772,2.635 L9.272,3.501 L9.772,4.367 L10.638,3.867 L11.504,3.367 L12.504,3.367 L13.004,2.501 L12.138,2.001 L11.272,1.501Z M12.504,7.099 L11.504,7.099 L10.504,7.099 L9.638,7.599 L10.504,8.099 L10.504,9.099 L11.004,9.965 L11.504,10.831 L12.370,10.331 L13.236,9.831 L14.236,9.831 L14.736,8.965 L13.870,8.465 L13.004,7.965Z" class="tile" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><path d="M-1.156,-8.561 L-1.156,-9.561 L-0.656,-10.427 L-0.156,-11.293 L-1.022,-11.793 L-1.888,-11.293 L-2.888,-11.293 L-3.888,-11.293 L-3.888,-10.293 L-3.888,-9.293 L-3.388,-8.427 L-3.888,-7.561 L-2.888,-7.561 L-2.022,-8.061Z M0.576,-2.097 L0.576,-3.097 L1.076,-3.963 L1.576,-4.829 L0.710,-5.329 L-0.156,-4.829 L-1.156,-4.829 L-2.156,-4.829 L-2.156,-3.829 L-2.156,-2.829 L-1.656,-1.963 L-2.156,-1.097 L-1.156,-1.097 L-0.290,-1.597Z M2.308,4.367 L2.308,3.367 L2.808,2.501 L3.308,1.635 L2.442,1.135 L1.576,1.635 L0.576,1.635 L-0.424,1.635 L-0.424,2.635 L-0.424,3.635 L0.076,4.501 L-0.424,5.367 L0.576,5.367 L1.442,4.867Z M4.040,10.831 L4.040,9.831 L4.540,8.965 L5.040,8.099 L4.174,7.599 L3.308,8.099 L2.308,8.099 L1.308,8.099 L1.308,9.099 L1.308,10.099 L1.808,10.965 L1.308,11.831 L2.308,11.831 L3.174,11.331Z M-3.388,-8.427 L-3.888,-9.293 L-3.888,-10.293 L-3.888,-11.293 L-4.888,-11.293 L-5.388,-10.427 L-6.254,-9.927 L-7.120,-9.427 L-6.620,-8.561 L-6.120,-7.695 L-5.254,-7.195 L-5.254,-6.195 L-4.388,-6.695 L-3.888,-7.561Z M-1.656,-1.963 L-2.156,-2.829 L-2.156,-3.829 L-2.156,-4.829 L-3.156,-4.829 L-3.656,-3.963 L-4.522,-3.463 L-5.388,-2.963 L-4.888,-2.097 L-4.388,-1.231 L-3.522,-0.731 L-3.522,0.269 L-2.656,-0.231 L-2.156,-1.097Z M0.076,4.501 L-0.424,3.635 L-0.424,2.635 L-0.424,1.635 L-1.424,1.635 L-1.924,2.501 L-2.790,3.001 L-3.656,3.501 L-3.156,4.367 L-2.656,5.233 L-1.790,5.733 L-1.790,6.733 L-0.924,6.233 L-0.424,5.367Z M1.808,10.965 L1.308,10.099 L1.308,9.099 L1.308,8.099 L0.308,8.099 L-0.192,8.965 L-1.058,9.465 L-1.924,9.965 L-1.424,10.831 L-0.924,11.697 L-0.058,12.197 L-0.058,13.197 L0.808,12.697 L1.308,11.831Z M-6.120,-13.159 L-6.986,-12.659 L-7.986,-12.659 L-8.986,-12.659 L-8.986,-11.659 L-8.120,-11.159 L-7.620,-10.293 L-7.120,-9.427 L-6.254,-9.927 L-5.388,-10.427 L-4.888,-11.293 L-3.888,-11.293 L-4.388,-12.159 L-5.254,-12.659Z M-4.388,-6.695 L-5.254,-6.195 L-6.254,-6.195 L-7.254,-6.195 L-7.254,-5.195 L-6.388,-4.695 L-5.888,-3.829 L-5.388,-2.963 L-4.522,-3.463 L-3.656,-3.963 L-3.156,-4.829 L-2.156,-4.829 L-2.656,-5.695 L-3.522,-6.195Z M13.272,-11.427 L12.406,-10.927 L11.406,-10.927 L10.406,-10.927 L10.406,-9.927 L11.272,-9.427 L11.772,-8.561 L12.272,-7.695 L13.138,-8.195 L14.004,-8.695 L14.504,-9.561 L15.504,-9.561 L15.004,-10.427 L14.138,-10.927Z M-2.656,-0.231 L-3.522,0.269 L-4.522,0.269 L-5.522,0.269 L-5.522,1.269 L-4.656,1.769 L-4.156,2.635 L-3.656,3.501 L-2.790,3.001 L-1.924,2.501 L-1.424,1.635 L-0.424,1.635 L-0.924,0.769 L-1.790,0.269Z M-0.924,6.233 L-1.790,6.733 L-2.790,6.733 L-3.790,6.733 L-3.790,7.733 L-2.924,8.233 L-2.424,9.099 L-1.924,9.965 L-1.058,9.465 L-0.192,8.965 L0.308,8.099 L1.308,8.099 L0.808,7.233 L-0.058,6.733Z M-8.120,-5.695 L-7.254,-6.195 L-6.254,-6.195 L-5.254,-6.195 L-5.254,-7.195 L-6.120,-7.695 L-6.620,-8.561 L-7.120,-9.427 L-7.986,-8.927 L-8.852,-8.427 L-9.352,-7.561 L-10.352,-7.561 L-9.852,-6.695 L-8.986,-6.195Z M9.540,-10.427 L10.406,-10.927 L11.406,-10.927 L12.406,-10.927 L12.406,-11.927 L11.540,-12.427 L11.040,-13.293 L10.540,-14.159 L9.674,-13.659 L8.808,-13.159 L8.308,-12.293 L7.308,-12.293 L7.808,-11.427 L8.674,-10.927Z M-6.388,0.769 L-5.522,0.269 L-4.522,0.269 L-3.522,0.269 L-3.522,-0.731 L-4.388,-1.231 L-4.888,-2.097 L-5.388,-2.963 L-6.254,-2.463 L-7.120,-1.963 L-7.620,-1.097 L-8.620,-1.097 L-8.120,-0.231 L-7.254,0.269Z M11.272,-3.963 L12.138,-4.463 L13.138,-4.463 L14.138,-4.463 L14.138,-5.463 L13.272,-5.963 L12.772,-6.829 L12.272,-7.695 L11.406,-7.195 L10.540,-6.695 L10.040,-5.829 L9.040,-5.829 L9.540,-4.963 L10.406,-4.463Z M-4.656,7.233 L-3.790,6.733 L-2.790,6.733 L-1.790,6.733 L-1.790,5.733 L-2.656,5.233 L-3.156,4.367 L-3.656,3.501 L-4.522,4.001 L-5.388,4.501 L-5.888,5.367 L-6.888,5.367 L-6.388,6.233 L-5.522,6.733Z M13.004,2.501 L13.870,2.001 L14.870,2.001 L15.870,2.001 L15.870,1.001 L15.004,0.501 L14.504,-0.365 L14.004,-1.231 L13.138,-0.731 L12.272,-0.231 L11.772,0.635 L10.772,0.635 L11.272,1.501 L12.138,2.001Z M-2.924,13.697 L-2.058,13.197 L-1.058,13.197 L-0.058,13.197 L-0.058,12.197 L-0.924,11.697 L-1.424,10.831 L-1.924,9.965 L-2.790,10.465 L-3.656,10.965 L-4.156,11.831 L-5.156,11.831 L-4.656,12.697 L-3.790,13.197Z M-10.852,-10.427 L-10.352,-9.561 L-10.352,-8.561 L-10.352,-7.561 L-9.352,-7.561 L-8.852,-8.427 L-7.986,-8.927 L-7.120,-9.427 L-7.620,-10.293 L-8.120,-11.159 L-8.986,-11.659 L-8.986,-12.659 L-9.852,-12.159 L-10.352,-11.293Z M-9.120,-3.963 L-8.620,-3.097 L-8.620,-2.097 L-8.620,-1.097 L-7.620,-1.097 L-7.120,-1.963 L-6.254,-2.463 L-5.388,-2.963 L-5.888,-3.829 L-6.388,-4.695 L-7.254,-5.195 L-7.254,-6.195 L-8.120,-5.695 L-8.620,-4.829Z M8.540,-8.695 L9.040,-7.829 L9.040,-6.829 L9.040,-5.829 L10.040,-5.829 L10.540,-6.695 L11.406,-7.195 L12.272,-7.695 L11.772,-8.561 L11.272,-9.427 L10.406,-9.927 L10.406,-10.927 L9.540,-10.427 L9.040,-9.561Z M-7.388,2.501 L-6.888,3.367 L-6.888,4.367 L-6.888,5.367 L-5.888,5.367 L-5.388,4.501 L-4.522,4.001 L-3.656,3.501 L-4.156,2.635 L-4.656,1.769 L-5.522,1.269 L-5.522,0.269 L-6.388,0.769 L-6.888,1.635Z M10.272,-2.231 L10.772,-1.365 L10.772,-0.365 L10.772,0.635 L11.772,0.635 L12.272,-0.231 L13.138,-0.731 L14.004,-1.231 L13.504,-2.097 L13.004,-2.963 L12.138,-3.463 L12.138,-4.463 L11.272,-3.963 L10.772,-3.097Z M-5.656,8.965 L-5.156,9.831 L-5.156,10.831 L-5.156,11.831 L-4.156,11.831 L-3.656,10.965 L-2.790,10.465 L-1.924,9.965 L-2.424,9.099 L-2.924,8.233 L-3.790,7.733 L-3.790,6.733 L-4.656,7.233 L-5.156,8.099Z M-13.084,-10.293 L-13.084,-9.293 L-13.584,-8.427 L-14.084,-7.561 L-13.218,-7.061 L-12.352,-7.561 L-11.352,-7.561 L-10.352,-7.561 L-10.352,-8.561 L-10.352,-9.561 L-10.852,-10.427 L-10.352,-11.293 L-11.352,-11.293 L-12.218,-10.793Z M-11.352,-3.829 L-11.352,-2.829 L-11.852,-1.963 L-12.352,-1.097 L-11.486,-0.597 L-10.620,-1.097 L-9.620,-1.097 L-8.620,-1.097 L-8.620,-2.097 L-8.620,-3.097 L-9.120,-3.963 L-8.620,-4.829 L-9.620,-4.829 L-10.486,-4.329Z M6.308,-8.561 L6.308,-7.561 L5.808,-6.695 L5.308,-5.829 L6.174,-5.329 L7.040,-5.829 L8.040,-5.829 L9.040,-5.829 L9.040,-6.829 L9.040,-7.829 L8.540,-8.695 L9.040,-9.561 L8.040,-9.561 L7.174,-9.061Z M-9.620,2.635 L-9.620,3.635 L-10.120,4.501 L-10.620,5.367 L-9.754,5.867 L-8.888,5.367 L-7.888,5.367 L-6.888,5.367 L-6.888,4.367 L-6.888,3.367 L-7.388,2.501 L-6.888,1.635 L-7.888,1.635 L-8.754,2.135Z M8.040,-2.097 L8.040,-1.097 L7.540,-0.231 L7.040,0.635 L7.906,1.135 L8.772,0.635 L9.772,0.635 L10.772,0.635 L10.772,-0.365 L10.772,-1.365 L10.272,-2.231 L10.772,-3.097 L9.772,-3.097 L8.906,-2.597Z M-7.888,9.099 L-7.888,10.099 L-8.388,10.965 L-8.888,11.831 L-8.022,12.331 L-7.156,11.831 L-6.156,11.831 L-5.156,11.831 L-5.156,10.831 L-5.156,9.831 L-5.656,8.965 L-5.156,8.099 L-6.156,8.099 L-7.022,8.599Z M9.772,4.367 L9.772,5.367 L9.272,6.233 L8.772,7.099 L9.638,7.599 L10.504,7.099 L11.504,7.099 L12.504,7.099 L12.504,6.099 L12.504,5.099 L12.004,4.233 L12.504,3.367 L11.504,3.367 L10.638,3.867Z M11.504,10.831 L11.504,11.831 L11.004,12.697 L10.504,13.563 L11.370,14.063 L12.236,13.563 L13.236,13.563 L14.236,13.563 L14.236,12.563 L14.236,11.563 L13.736,10.697 L14.236,9.831 L13.236,9.831 L12.370,10.331Z" class="tile flip" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>Three orbits, twelve tiles to a period</b><br>
+the search for fewer ran to its end and found none</div></div>
+</div>
+<div class="prose">
+<p>
+For this polygon the bound from the boundary and the answer from the search agree: its
+isohedral number is forced by arithmetic.
+
+</p>
+
+<p>
+The same test can be run for a tile restricted to two of its kinds of copy, which is
+what a decoration of the edges does. In the hat's branch (copies turned by multiples
+of 60°, reflected or not) 1 504 509 polygons of 7 to
+14 edges are lopsided, six can be surrounded,
+five of them stop after one corona, and
+the one that is left is Tile(1,&nbsp;1): the hat. For it
+the equations say that between 2.9&nbsp;% and 12.7&nbsp;% of the tiles of any tiling
+are reflected, on every large scale; a periodic tiling would need at least
+eight tiles to a period, and the search for one with up to
+ten orbits ran to its end and found none.
+Up to its own size the hat is the only polygon that arithmetic forces to be uneven and
+geometry lets live.
 </p>
 
 
