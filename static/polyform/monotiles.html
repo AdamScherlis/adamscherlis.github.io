@@ -2663,6 +2663,83 @@ Nothing at 45° is left without a period at these sizes.
 
 
 
+<h3 id="obstructed">Polygons that arithmetic forbids a period</h3>
+<p>
+A lopsided polygon is allowed periods, only long ones. Can the same equations forbid a
+period outright? For a periodic tiling they say that one whole number, a quadratic
+expression in the counts of the kinds of copy, equals the norm of a number that records
+how the copies are turned: a number of the form x² + xy + y² at 30°, a sum of two squares
+at 45°. That is a single quadratic equation in five unknowns, and whether such an
+equation has a solution in fractions can be decided exactly. By the theorem of Hasse and
+Minkowski it has one unless it fails either over the real numbers or modulo the powers of
+some prime, and only finitely many primes can matter.
+</p>
+<p>
+For nearly every polygon the answer is that a solution exists: with all five terms
+present the equation always has one, and the solutions in fractions then lie densely among
+the real ones, so the arithmetic says nothing more than the window above. Tile(1,&nbsp;1)
+is such a polygon. In the hat's branch and in the Spectre's, where it has no periodic
+tiling, its equations still have solutions — in the Spectre's branch the smallest would
+have eleven tiles — so what forbids a period there is a fact about
+its tilings, not about its outline. The exceptions are the polygons whose equation loses terms: those
+whose copies all have the same area form whatever their kind, and those for which the
+term recording the turns is zero. For some of these the equation has no solution at all.
+Such a polygon has <b>no periodic tiling by any isometries</b>, by a few lines of
+arithmetic on its boundary; if it tiled the plane it would be a monotile, and no further
+proof would be needed. The criterion is tested the usual way: of the
+7 950 polygons of the every-subgroup sweep with a stored periodic tiling,
+it forbids none.
+</p>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>polygons</th><th>edges</th><th>how many</th>
+<th title="the equation has all five terms, and so a solution">five terms</th>
+<th title="no solution in fractions, and not already proved a non-tiler by the window">no period possible</th>
+<th>can be surrounded</th><th>twice</th></tr></thead>
+<tbody>
+
+<tr><td>30°, every turn</td><td>6–14</td><td>33 279 555</td>
+<td>31 448 766</td><td>154 423</td>
+<td>4</td>
+<td class="zero">0</td></tr>
+
+<tr><td>30°, the hat's turns (0°, ±60°, ±90°)</td><td>8–21</td><td>8 057 892</td>
+<td>7 901 273</td><td>4 398</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+<tr><td>45°, every turn</td><td>8–16</td><td>5 444 661</td>
+<td>5 069 669</td><td>22 846</td>
+<td class="zero">0</td>
+<td class="zero">0</td></tr>
+
+</tbody></table></div>
+<div class="prose">
+<p>
+181 667 polygons are forbidden a period and are not already known not to
+tile. Four of them can be surrounded by
+copies once, and none twice.
+So none of them tiles: at these sizes the polygons that could be
+proved aperiodic by their area alone do not exist.
+The search is cheap — the arithmetic discards nearly every polygon before any geometry —
+and what it would find is unambiguous, which is the reason to keep running it at larger
+sizes.
+</p>
+</div>
+
+<div class="shapes plates">
+
+  <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-1.194 -2.560 3.254 3.620" width="99" height="110"><path d="M0.000,-0.000 L1.000,-0.000 L1.866,-0.500 L1.866,-1.500 L0.866,-1.500 L0.366,-2.366 L-0.500,-1.866 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L1.866,-0.500 L1.866,-1.500 L0.866,-1.500 L0.366,-2.366 L-0.500,-1.866 L-0.500,-0.866 L-1.000,-0.000 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+  <div class="cap"><b>10 edges.</b> Every copy has the same area form, and a period
+  would need 96 to be of the form x² + xy + y² in fractions, which it is not.
+  One corona, edge to edge.</div></div>
+
+</div>
+
+<div class="prose">
+
+
+
 <h3 id="polydoms">A different kind of order: every orientation</h3>
 <p>
 Every search above has a finite list of orientations built in: the polygons live in a
