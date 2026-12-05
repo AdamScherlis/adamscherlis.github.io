@@ -2176,7 +2176,10 @@ turns. It does not tile: with the neighbours a tiling could use, no patch gets p
 stage the patch is a polygon without holes. The patch drawn here is stored with the data and
 checked again each time this page is built.
 With every possible neighbour allowed there is no further ring either: 6 is
-its Heesch number for edge-to-edge patches.
+its Heesch number for edge-to-edge patches. A finite patch, unlike a
+tiling, might still gain from copies slid along a line; for a polygon on a lattice any
+such slide across one line can be taken to be half a step, and with half-steps allowed
+the search again ends with 6 rings and no more.
 The largest Heesch number in print that we know of is 6 (Bašić, 2021), and the surveys of
 polyforms by area that we know of stop well short of this shape's size; we have not been
 able to check the literature from here, and make no claim beyond the patch itself.
@@ -2312,6 +2315,35 @@ might gain from sides that are slid against each other, and that is not searched
 <div class="cap"><b>3 rings</b>, 22 edges<br>turns 0 2 2 2 2 10 10 2 10 2 2 10 2 2 2 2 10 10 0 2 2 10</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.416 -6.478 5.831 7.760" width="68" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L2.500,-2.598 L3.000,-3.464 L2.500,-4.330 L3.000,-5.196 L2.500,-6.062 L1.500,-6.062 L1.000,-5.196 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L2.500,-2.598 L3.000,-3.464 L2.500,-4.330 L3.000,-5.196 L2.500,-6.062 L1.500,-6.062 L1.000,-5.196 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>3 rings</b>, 22 edges<br>turns 0 2 2 10 0 2 10 2 2 2 2 10 2 10 10 2 10 2 2 2 2 10</div></div>
+
+</div>
+<div class="prose">
+
+
+<p>
+The same count, every neighbour allowed, was then made for all 384 polygons
+of the one-length sweeps that do not tile although their neighbours survive the pruning
+&mdash; the ones that look most like tilers. 76 have
+exactly 1 ring, 247 have
+exactly 2 rings, 51 have
+exactly 3 rings, 2 have
+exactly 4 rings, 1 has
+exactly 6 rings; for 7 the search one ring deeper did not
+finish. For 240 of them that is more than the neighbours of a tiling allow.
+Those with four or more are below. And for the 56 with three rings or more
+the count was made again with copies allowed half a step out of line: none gains a
+ring that way.
+</p>
+</div>
+<div class="shapes">
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.390 -4.720 7.280 5.110" width="128" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.500,-0.866 L4.000,-1.732 L4.500,-2.598 L4.000,-3.464 L3.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.500,-0.866 L4.000,-1.732 L4.500,-2.598 L4.000,-3.464 L3.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>6 rings</b>, 20 edges<br>turns 0 0 2 0 0 2 2 10 2 2 2 10 10 10 2 2 2 2 10 2 (30°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.170 -2.733 4.530 3.563" width="114" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L1.809,-0.588 L2.118,-1.539 L1.809,-2.490 L1.000,-1.902 L0.691,-0.951 L-0.118,-1.539 L-1.118,-1.539 L-1.927,-0.951 L-1.118,-0.363 L-0.809,0.588Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L1.809,-0.588 L2.118,-1.539 L1.809,-2.490 L1.000,-1.902 L0.691,-0.951 L-0.118,-1.539 L-1.118,-1.539 L-1.927,-0.951 L-1.118,-0.363 L-0.809,0.588Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>4 or more rings</b>, 12 edges<br>turns 1 1 1 3 1 7 1 1 3 9 3 9 (36°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.210 -1.942 3.920 3.018" width="117" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L0.000,-1.732 L-1.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.000,-0.000 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L1.500,-0.866 L1.000,-1.732 L0.500,-0.866 L0.000,-1.732 L-1.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.000,-0.000 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>4 rings</b>, 12 edges<br>turns 2 2 4 8 2 4 8 2 4 10 4 10 (30°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.480 -5.676 8.960 6.156" width="131" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L5.500,-2.598 L6.000,-3.464 L5.500,-4.330 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L3.000,-3.464 L2.500,-2.598 L1.500,-2.598 L1.000,-3.464 L-0.000,-3.464 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L4.000,-0.000 L4.500,-0.866 L5.000,-1.732 L5.500,-2.598 L6.000,-3.464 L5.500,-4.330 L4.500,-4.330 L4.000,-5.196 L3.000,-5.196 L2.500,-4.330 L3.000,-3.464 L2.500,-2.598 L1.500,-2.598 L1.000,-3.464 L-0.000,-3.464 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>4 rings</b>, 24 edges<br>turns 0 0 0 2 0 0 0 2 2 10 2 2 2 10 10 10 2 2 10 2 2 2 10 2 (30°)</div></div>
 
 </div>
 <div class="prose">
@@ -2526,7 +2558,7 @@ the polygem idea past the sizes already tabulated.</li>
 
 </main>
 <footer class="site">
-  Generated 25 November 2026 from 400 classification rows
+  Generated 5 December 2026 from 400 classification rows
   (115 025 990 shapes) by <code>site/build.py</code>; every number on this
   site is computed from the dataset at build time.
   Source and data: <a href="https://github.com/AdamScherlis/polyform">github.com/AdamScherlis/polyform</a>.
