@@ -2189,10 +2189,25 @@ its Heesch number for edge-to-edge patches. A finite patch, unlike a
 tiling, might still gain from copies slid along a line; for a polygon on a lattice any
 such slide across one line can be taken to be half a step, and with half-steps allowed
 the search again ends with 6 rings and no more.
-The largest Heesch number in print that we know of is 6 (Bašić, 2021), and the surveys of
-polyforms by area that we know of stop well short of this shape's size; we have not been
-able to check the literature from here, and make no claim beyond the patch itself.
 </p>
+
+<p>
+That last doubt can be removed altogether, for this polygon and every other whose corners are
+all 120° or 240°. Round a copy that is surrounded, the other copies have to fill 240°, 120° or
+180° at each point of its boundary, out of corners of 120° and 240° and straight sides; the only
+ways to do it put no corner inside a side and no side through a corner. So a surrounded copy
+shares a <i>whole</i> side with every copy that touches it, every patch of rings lies on one
+triangular grid, and nothing can be slid. And on that grid the count has been made a second
+time by a program that shares nothing with the first &mdash; one formula over every way of
+placing the 36 triangles, handed to a SAT solver: a patch of
+six rings that is a disc, and no further ring among
+82 420 placements, with or without a hole in it.
+<b>The Heesch number of this polygon is 6.</b> The largest in print is 6
+(Bašić, 2021, for a figure made of six hexagons and eleven and a half triangles; before that 5,
+Mann's, since 2001), and whether Heesch numbers are bounded in the plane is open. This one has
+no bumps or nicks added to it: it is a polyiamond as it stands.
+</p>
+
 </div>
 <div class="shapes plates"><div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.390 -4.720 7.280 5.110" width="171" height="120"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.500,-0.866 L4.000,-1.732 L4.500,-2.598 L4.000,-3.464 L3.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.500,-0.866 L4.000,-1.732 L4.500,-2.598 L4.000,-3.464 L3.000,-3.464 L2.500,-4.330 L1.500,-4.330 L1.000,-3.464 L1.500,-2.598 L1.000,-1.732 L-0.000,-1.732 L-0.500,-2.598 L-1.500,-2.598 L-2.000,-1.732 L-1.500,-0.866 L-0.500,-0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>20 unit edges</b><br>turns 0 0 2 0 0 2 2 10 2 2 2 10 10 10 2 2 2 2 10 2 (units of 30°)</div></div></div>
@@ -2289,8 +2304,11 @@ until one depth is shown impossible.
 Of the 80 416 that do not tile, 15 have 3 rings or more;
 2 of those had left no trace in the tiling sweep, where their neighbours do not
 survive. For 3 the search one ring deeper did not finish, and the count is
-what was found. (Exact for edge-to-edge patches: a finite patch, unlike a tiling,
-might gain from sides that are slid against each other, and that is not searched.)
+what was found. For outlines with corners of 120° and 240° these are Heesch numbers
+with no proviso, by the argument above: nothing can be slid. (The
+four polygons that the patch-growing search left unfinished or open
+here and in the tiling sweep were finished by the SAT count:
+three rings for the one with 20 edges, three rings for the one with 22 edges, one ring for the one with 22 edges, two rings for the one with 23 edges, the patch a disc.)
 </p>
 </div>
 <div class="shapes">
@@ -2327,6 +2345,44 @@ might gain from sides that are slid against each other, and that is not searched
 
 </div>
 <div class="prose">
+
+
+<h3 id="marked-heesch">Marked tiles: where the records used to come from</h3>
+<p>
+The tiles that have held the record are <i>marked</i>: polyforms with bumps and nicks on
+their edges. A marked tile has an arithmetic of its own. Inside a patch every nick holds a bump,
+so a tile with one nick more than bumps leaves one unmatched nick on the boundary of the patch
+for each tile in it, and the boundary runs out. For a hexagon with one mark to a side that
+happens at the fourth ring (37 tiles and 42 sides after three, 61 and 54 after four), and
+Ammann's hexagon &mdash; three nicks, two bumps, one side flat &mdash; has exactly three.
+</p>
+<p>
+The marked tiles of the <a href="decorations.html">edge-markings page</a> had never had their rings counted: the search that
+counts them took a copy to be the cells it covers, which is wrong for a marked tile. One that
+reads the marks (a copy is an isometry, and the marks are checked between every two copies
+that touch) was run over all 145 486 markings on file that do not tile, in
+35 families: 139 092 with no ring, 5 930 with one ring, 392 with two rings, 72 with three rings.
+Nothing passes three.
+</p>
+<p>
+More kinds of mark do not help. Of the 52 hexagons with a bump, a nick or nothing
+on each side, one has three rings and none more: Ammann's. With
+two marks to a side &mdash; a count allows about seven rings &mdash; there are
+22 577 hexagons up to symmetry: 21 871 cannot be surrounded at all,
+622 are surrounded as often as the search was asked (they tile, as far as that shows),
+and the most that any of the rest has is three, Ammann's hexagon again with
+each mark doubled.
+</p>
+<p>
+A bigger tile does. For a row of hexagons with one edge flat and one nick more than bumps on
+all the others, every marking was tried:
+three rings at most for one hexagon (6 markings), four rings at most for two hexagons (318 markings), four rings at most for three hexagons (6 016 markings), five rings at most for four hexagons (109 430 markings).
+Each time one marking has them, and it is the same one: round the boundary, the flat edge,
+then all the nicks, then all the bumps. Continued by that rule it has
+five for five, five for six, five for seven, five for eight.
+These are Mann's tiles and his number, found here without being asked for &mdash; which is the
+check on the search &mdash; and the family stops at five, as he found.
+</p>
 
 
 <p>
@@ -2892,11 +2948,10 @@ What makes this more than a second proof is that it costs ten microseconds a pol
 works in any ring of directions, for any group of motions. In rings finer than 30° there
 are more equations than unknowns, and a polygon taken at random fails them outright.
 And at 30° itself it reaches what the last section could not: polygons
-without any symmetry, placed by every isometry. Of 10 218 851 balanced
+without any symmetry, placed by every isometry. Of 33 279 464 balanced
 polygons with 8 to 14 edges,
-3 578 are barred from every periodic tiling by one forced
-statistic — and not one of them can be surrounded by copies
-even once.
+15 515 are barred from every periodic tiling by one forced
+statistic.
 </p>
 
 <p>
@@ -2908,9 +2963,9 @@ empty the polygon does not tile in the branch — and the proof is a single row 
 numbers, found by a linear program and checked exactly. This is where most of the power
 is. With every isometry the rank alone settles few polygons, since ten unknowns against
 three equations leave seven dimensions; the polytope is empty for most of them. Over the
-rings below, with every isometry, 19 976 834 of 24 956 603
+rings below, with every isometry, 26 992 652 of 47 832 690
 balanced polygons that do not tile by a criterion
-(80%) are shown not to tile at all,
+(56%) are shown not to tile at all,
 at a few microseconds each.
 </p>
 <p>
@@ -2935,83 +2990,115 @@ only the complete searches below can.
 <thead><tr><th>ring</th><th>copies allowed</th>
 <th title="classes of pairs of kinds: the unknown autocorrelation">unknowns</th>
 <th title="coordinates the group leaves invariant: the rows of the matrix">equations</th>
-<th>edges</th><th>balanced polygons</th>
+<th>edges</th><th title="every polygon of those sizes, or only the balanced ones">polygons</th>
 <th title="the matrix forces the proportions to vanish, or leaves no non-negative autocorrelation">cannot tile</th>
 <th title="a statistic forced to a value no rational proportions can give">no periodic tiling</th>
 <th>of those, can be surrounded</th></tr></thead>
 <tbody>
 
 <tr><td>36°</td><td>every isometry</td><td>8</td><td>1</td>
-<td>8–14</td><td>1 853 780</td><td>639 066</td><td>0</td>
+<td>8–14</td><td>1 853 780 (balanced)</td><td>639 066</td><td>0</td>
 <td class="zero">0</td></tr>
 
 <tr><td>30°</td><td>every isometry</td><td>10</td><td>3</td>
-<td>8–14</td><td>10 218 851</td><td>7 041 782</td><td>3 578</td>
-<td class="zero">0</td></tr>
+<td>8–14</td><td>33 279 464</td><td>14 057 600</td><td>15 515</td>
+<td>3</td></tr>
 
 <tr><td>25.7143°</td><td>every isometry</td><td>11</td><td>4</td>
-<td>8–12</td><td>722 808</td><td>499 549</td><td>0</td>
+<td>8–12</td><td>722 808 (balanced)</td><td>499 549</td><td>0</td>
 <td class="zero">0</td></tr>
 
 <tr><td>22.5°</td><td>every isometry</td><td>13</td><td>8</td>
-<td>8–12</td><td>1 743 912</td><td>1 484 446</td><td>354</td>
+<td>8–12</td><td>1 743 912 (balanced)</td><td>1 484 446</td><td>354</td>
 <td class="zero">0</td></tr>
 
 <tr><td>20°</td><td>every isometry</td><td>14</td><td>10</td>
-<td>8–12</td><td>3 579 882</td><td>3 144 523</td><td>0</td>
+<td>8–12</td><td>3 579 882 (balanced)</td><td>3 144 523</td><td>0</td>
 <td class="zero">0</td></tr>
 
 <tr><td>18°</td><td>every isometry</td><td>16</td><td>16</td>
-<td>8–12</td><td>7 184 101</td><td>6 521 418</td><td>17 742</td>
+<td>8–12</td><td>7 184 101 (balanced)</td><td>6 521 418</td><td>17 742</td>
 <td class="zero">0</td></tr>
 
 <tr><td>15°</td><td>every isometry</td><td>19</td><td>29</td>
-<td>6–10</td><td>215 155</td><td>166 446</td><td>332</td>
+<td>6–10</td><td>215 155 (balanced)</td><td>166 446</td><td>332</td>
 <td class="zero">0</td></tr>
 
 <tr><td>12°</td><td>every isometry</td><td>23</td><td>56</td>
-<td>6–10</td><td>591 274</td><td>479 604</td><td>0</td>
+<td>6–10</td><td>591 274 (balanced)</td><td>479 604</td><td>0</td>
 <td class="zero">0</td></tr>
 
 <tr><td>30°</td><td>turns only</td><td>4</td><td>3</td>
-<td>8–14</td><td>10 218 851</td><td>8 476 925</td><td>735 542</td>
-<td class="zero">0</td></tr>
+<td>8–14</td><td>33 279 464</td><td>15 748 285</td><td>947 606</td>
+<td>4</td></tr>
 
 <tr><td>30°</td><td>the hat's branch</td><td>5</td><td>4</td>
-<td>8–14</td><td>10 218 851</td><td>8 576 585</td><td>101 674</td>
-<td>1: Tile(1,&nbsp;1)</td></tr>
+<td>8–14</td><td>33 279 464</td><td>19 559 480</td><td>171 280</td>
+<td>5: Tile(1,&nbsp;1)</td></tr>
 
 <tr><td>30°</td><td>the third branch</td><td>5</td><td>4</td>
-<td>8–14</td><td>10 218 851</td><td>8 713 781</td><td>253 483</td>
+<td>8–14</td><td>33 279 464</td><td>19 137 547</td><td>301 938</td>
 <td class="zero">0</td></tr>
 
 <tr><td>22.5°</td><td>turns only</td><td>5</td><td>10</td>
-<td>8–12</td><td>1 743 912</td><td>1 593 847</td><td>284</td>
+<td>8–12</td><td>1 743 912 (balanced)</td><td>1 593 847</td><td>284</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>the hat's branch</td><td>7</td><td>13</td>
+<td>8–12</td><td>1 743 912</td><td>1 529 664</td><td>7 560</td>
+<td class="zero">0</td></tr>
+
+<tr><td>22.5°</td><td>the third branch</td><td>7</td><td>13</td>
+<td>8–12</td><td>1 743 912</td><td>1 566 024</td><td>6 988</td>
 <td class="zero">0</td></tr>
 
 <tr><td>20°</td><td>turns only</td><td>5</td><td>14</td>
-<td>8–12</td><td>3 579 882</td><td>3 328 937</td><td>2</td>
+<td>8–12</td><td>3 579 882 (balanced)</td><td>3 328 937</td><td>2</td>
 <td class="zero">0</td></tr>
 
 <tr><td>18°</td><td>turns only</td><td>6</td><td>22</td>
-<td>8–12</td><td>7 184 101</td><td>6 742 295</td><td>8 023</td>
+<td>8–12</td><td>7 184 101 (balanced)</td><td>6 742 295</td><td>8 023</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>the hat's branch</td><td>8</td><td>26</td>
+<td>8–12</td><td>8 146 567</td><td>7 540 625</td><td>14 214</td>
+<td class="zero">0</td></tr>
+
+<tr><td>18°</td><td>the third branch</td><td>8</td><td>26</td>
+<td>8–12</td><td>8 146 567</td><td>7 627 418</td><td>13 614</td>
 <td class="zero">0</td></tr>
 
 <tr><td>15°</td><td>turns only</td><td>7</td><td>43</td>
-<td>6–10</td><td>215 155</td><td>177 164</td><td>171</td>
+<td>6–10</td><td>215 155 (balanced)</td><td>177 164</td><td>171</td>
+<td class="zero">0</td></tr>
+
+<tr><td>15°</td><td>the hat's branch</td><td>10</td><td>50</td>
+<td>8–10</td><td>484 665</td><td>410 558</td><td>954</td>
+<td class="zero">0</td></tr>
+
+<tr><td>15°</td><td>the third branch</td><td>10</td><td>50</td>
+<td>8–10</td><td>484 665</td><td>414 271</td><td>1 272</td>
 <td class="zero">0</td></tr>
 
 <tr><td>12°</td><td>turns only</td><td>8</td><td>91</td>
-<td>6–10</td><td>591 274</td><td>501 584</td><td>0</td>
+<td>6–10</td><td>591 274 (balanced)</td><td>501 584</td><td>0</td>
 <td class="zero">0</td></tr>
 
 </tbody></table></div>
 <div class="prose">
 <p>
-Across these rings 1 121 185 polygons have the hat's kind of obstruction
-to a period, and
-the only ones that can be surrounded are the hat's family. So the obstruction
+Across these rings 1 507 849 polygons have the hat's kind of obstruction
+to a period. Apart from the hat's
+family, five of them can be surrounded at all, and none of those more than
+once. So the obstruction
 is common; what is rare is having it and fitting together at all.
+</p>
+<p>
+Where the table does not say "balanced" it counts every polygon of those sizes. A polygon
+that is not balanced does not close up in the lift, but its tilings lift all the same once
+the lattice is divided by the charges of its copies, and the equations are read off there
+(for the polygons with an odd number of edges, which are never balanced, there is no other
+way).
 </p>
 
 <p>
@@ -3228,7 +3315,7 @@ the polygem idea past the sizes already tabulated.</li>
 
 </main>
 <footer class="site">
-  Generated 5 December 2026 from 400 classification rows
+  Generated 17 December 2026 from 400 classification rows
   (115 025 990 shapes) by <code>site/build.py</code>; every number on this
   site is computed from the dataset at build time.
   Source and data: <a href="https://github.com/AdamScherlis/polyform">github.com/AdamScherlis/polyform</a>.
