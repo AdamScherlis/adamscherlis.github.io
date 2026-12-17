@@ -1989,10 +1989,10 @@ was compared on.
 <td>69</td><td>3</td><td>4</td></tr>
 
 <tr><td>30°</td><td>corners of 120° and 240° only</td><td>1</td>
-<td>6–24</td><td>619 679</td><td>40 648</td>
-<td>1</td><td>7 669</td><td>245</td>
-<td>167</td><td>12</td>
-<td>77</td><td>6</td><td>1</td></tr>
+<td>6–26</td><td>4 172 517</td><td>144 291</td>
+<td>1</td><td>28 719</td><td>570</td>
+<td>375</td><td>12</td>
+<td>193</td><td>6</td><td>2</td></tr>
 
 <tr><td>30°</td><td>turns of 60° and 120° only</td><td>1</td>
 <td>6–19</td><td>10 397 313</td><td>623 986</td>
@@ -2083,8 +2083,8 @@ was compared on.
 <p>
 Counting a polygon once for each row it appears in (one with 60° turns is a polygon of the
 30° ring and of the 15° ring, and the hat's turns are among all turns), that is
-32 447 926 polygons and
-292 647 597 pairs of a polygon and a branch.
+36 000 764 polygons and
+296 200 435 pairs of a polygon and a branch.
 
 The unsettled pairs are
 Tile(1,&nbsp;1)
@@ -2099,10 +2099,12 @@ the hat's family, its two kinds of edge in that ratio; the hat
 (30°, two lengths) in
 2 branches.
 These are the known monotiles, found again with no arithmetic to point at them.
- 1 further pair is unsettled and
+ 2 further pairs are unsettled and
 listed in the data (<code>data/equilateral/free-*.jsonl</code>):
 the 23-gon with turns 0 2 2 0 2 10 2 0 2 10 2 0 10 2 2 2 2 10 0 2 10 10 2 (in units of 30°)
-with every placement, which has 73 ways to sit beside a copy of itself.
+with every placement, which has 73 ways to sit beside a copy of itself; 
+the 26-gon with turns 0 0 2 0 0 2 2 0 0 10 0 0 10 2 2 2 2 10 0 0 2 0 0 2 10 2 (in units of 30°)
+with every placement.
 
 
 
@@ -2137,6 +2139,9 @@ the 22-gon with turns 0 2 0 2 0 2 0 2 0 10 2 2 0 10 0 2 2 2 0 2 10 10 (units of 
 no periodic tiling with 6 orbits of tiles or fewer; 
 the 24-gon with turns 0 0 0 2 0 0 0 2 2 10 2 2 2 10 10 10 2 2 10 2 2 2 10 2 (units of 30°),
 3 rings, 18 ways to sit beside a copy, and
+no periodic tiling with 4 orbits of tiles or fewer; 
+the 26-gon with turns 0 2 0 2 2 0 10 0 10 2 2 2 10 0 2 0 2 10 2 0 2 0 2 10 10 2 (units of 30°),
+3 rings, 37 ways to sit beside a copy, and
 no periodic tiling with 4 orbits of tiles or fewer; 
 the 14-gon with turns 0 2 4 10 10 2 2 2 10 2 2 2 10 2 (units of 30°),
 3 rings, 32 ways to sit beside a copy, and
@@ -2205,7 +2210,10 @@ six rings that is a disc, and no further ring among
 <b>The Heesch number of this polygon is 6.</b> The largest in print is 6
 (Bašić, 2021, for a figure made of six hexagons and eleven and a half triangles; before that 5,
 Mann's, since 2001), and whether Heesch numbers are bounded in the plane is open. This one has
-no bumps or nicks added to it: it is a polyiamond as it stands.
+no bumps or nicks added to it: it is a polyiamond as it stands, and among plain polyforms the
+most reported is 4 (Kaplan's enumeration of 2021, which takes polyiamonds to 24 triangles; this
+one has 36 and a short boundary, which a list by area does not reach and a
+list by perimeter does).
 </p>
 
 </div>
@@ -2306,9 +2314,9 @@ Of the 80 416 that do not tile, 15 have 3 rings or more;
 survive. For 3 the search one ring deeper did not finish, and the count is
 what was found. For outlines with corners of 120° and 240° these are Heesch numbers
 with no proviso, by the argument above: nothing can be slid. (The
-four polygons that the patch-growing search left unfinished or open
-here and in the tiling sweep were finished by the SAT count:
-three rings for the one with 20 edges, three rings for the one with 22 edges, one ring for the one with 22 edges, two rings for the one with 23 edges, the patch a disc.)
+six polygons that the patch-growing search left unfinished or open,
+or counted only with the neighbours a tiling could use, were counted by the SAT formula:
+three rings for the one with 20 edges, three rings for the one with 22 edges, one ring for the one with 22 edges, two rings for the one with 23 edges, three rings for the one with 26 edges, three rings for the one with 26 edges, the patch a disc.)
 </p>
 </div>
 <div class="shapes">
@@ -2381,7 +2389,9 @@ Each time one marking has them, and it is the same one: round the boundary, the 
 then all the nicks, then all the bumps. Continued by that rule it has
 five for five, five for six, five for seven, five for eight.
 These are Mann's tiles and his number, found here without being asked for &mdash; which is the
-check on the search &mdash; and the family stops at five, as he found.
+check on the search &mdash; and the family stops at five, as he found. The row is what
+matters: the eight other shapes of three and four hexagons, marked in every
+such way (1 158 856 markings), have two rings at most.
 </p>
 
 
@@ -2425,7 +2435,7 @@ looked for the fewest, by pairing the edges of that many labelled copies &mdash;
 edge, and for a polygon with no symmetry of its own an exhausted search with fewer copies
 is a proof that fewer will not do. Among the one-length polygons above that were examined
 this way, with every placement allowed (a polygon counted once for each row it is in):
-2 with 1 orbit, 7 523 with 2 orbits, 462 with 3 orbits, 63 with 4 orbits, 5 with 5 orbits, 4 with 6 orbits, 6 with 8 orbits.
+2 with 1 orbit, 7 631 with 2 orbits, 560 with 3 orbits, 64 with 4 orbits, 6 with 5 orbits, 4 with 6 orbits, 6 with 8 orbits.
 Those that need five or more:
 </p>
 </div>
@@ -2454,6 +2464,8 @@ Those that need five or more:
 <div class="cap"><b>5 orbits</b>, 10 tiles to a period<br>13 edges, turns 0 2 2 10 2 2 10 4 2 0 10 0 4 (30°)</div></div>
 <div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-1.300 -5.300 4.600 5.600" width="74" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.000,-1.000 L3.000,-2.000 L2.000,-2.000 L2.000,-3.000 L3.000,-3.000 L3.000,-4.000 L3.000,-5.000 L2.000,-5.000 L2.000,-4.000 L1.000,-4.000 L-0.000,-4.000 L-0.000,-3.000 L-1.000,-3.000 L-1.000,-2.000 L-0.000,-2.000 L-0.000,-1.000Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L3.000,-0.000 L3.000,-1.000 L3.000,-2.000 L2.000,-2.000 L2.000,-3.000 L3.000,-3.000 L3.000,-4.000 L3.000,-5.000 L2.000,-5.000 L2.000,-4.000 L1.000,-4.000 L-0.000,-4.000 L-0.000,-3.000 L-1.000,-3.000 L-1.000,-2.000 L-0.000,-2.000 L-0.000,-1.000Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
 <div class="cap"><b>5 orbits</b>, 20 tiles to a period<br>20 edges, turns 0 0 2 0 2 6 6 2 0 2 2 6 0 2 6 2 2 6 0 2 (45°)</div></div>
+<div class="shapecard"><svg xmlns="http://www.w3.org/2000/svg" class="shape" role="img" viewBox="-2.968 -7.396 5.935 8.730" width="61" height="90"><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L0.500,-2.598 L1.000,-3.464 L0.500,-4.330 L-0.500,-4.330 L-1.000,-5.196 L-0.500,-6.062 L-1.000,-6.928 L-2.000,-6.928 L-2.500,-6.062 L-2.000,-5.196 L-2.500,-4.330 L-2.000,-3.464 L-1.500,-2.598 L-0.500,-2.598 L0.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="cell" stroke="none" style="stroke:none"/><path d="M0.000,-0.000 L1.000,-0.000 L2.000,-0.000 L2.500,-0.866 L2.000,-1.732 L1.000,-1.732 L0.500,-2.598 L1.000,-3.464 L0.500,-4.330 L-0.500,-4.330 L-1.000,-5.196 L-0.500,-6.062 L-1.000,-6.928 L-2.000,-6.928 L-2.500,-6.062 L-2.000,-5.196 L-2.500,-4.330 L-2.000,-3.464 L-1.500,-2.598 L-0.500,-2.598 L0.000,-1.732 L-0.500,-0.866 L-1.500,-0.866 L-2.000,-0.000 L-1.500,0.866 L-0.500,0.866Z" class="edge" fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+<div class="cap"><b>5 orbits</b>, 10 tiles to a period<br>26 edges, turns 0 2 2 2 10 10 2 2 10 10 2 2 2 2 10 2 0 2 10 10 10 2 2 2 2 10 (30°)</div></div>
 
 </div>
 <div class="prose">
